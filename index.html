@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Dad, I'm Bored</title>
+<style>
+  :root {
+    --ground: #F4F1FB; --paper: #FFFFFF; --ink: #241E43; --muted: #5E5878;
+    --accent: #6C4CE0; --line: #E4DEF6; --border: #241E43; --shadow: rgba(36,30,67,0.16);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #16132A; --paper: #201B3A; --ink: #EFECFB; --muted: #A79FC9;
+      --accent: #B39CFF; --line: #322B54; --border: #4A417A; --shadow: rgba(0,0,0,0.45);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--ground); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.66; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 72px; }
+  .brand {
+    display: inline-block;
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
+    font-weight: 800; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--paper); background: var(--accent); padding: 6px 12px; border-radius: 999px;
+    transform: rotate(-1.5deg);
+  }
+  .card {
+    margin-top: 20px; background: var(--paper); border: 2.5px solid var(--border);
+    border-radius: 22px; padding: clamp(26px, 5vw, 48px); box-shadow: 6px 6px 0 var(--shadow);
+  }
+  h1 {
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
+    font-weight: 800; font-size: clamp(30px, 6vw, 40px); line-height: 1.08;
+    letter-spacing: -0.01em; text-wrap: balance; margin: 20px 0 6px;
+  }
+  .dates { color: var(--muted); font-size: 14px; font-weight: 600; margin: 0 0 4px; font-variant-numeric: tabular-nums; }
+  .lede { color: var(--ink); font-size: 17px; margin: 18px 0 0; }
+  .lede .op { color: var(--muted); }
+  h2 {
+    font-family: ui-rounded, "SF Pro Rounded", -apple-system, system-ui, sans-serif;
+    font-weight: 800; font-size: 20px; letter-spacing: -0.005em; margin: 40px 0 10px;
+    padding-top: 22px; border-top: 1.5px solid var(--line);
+  }
+  p { margin: 12px 0; max-width: 65ch; }
+  a { color: var(--accent); font-weight: 700; text-decoration: none; border-bottom: 2px solid var(--line); }
+  a:hover { border-bottom-color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+  ul { margin: 12px 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; max-width: 65ch; }
+  li { position: relative; padding-left: 26px; }
+  li::before { content: ""; position: absolute; left: 2px; top: 0.62em; width: 9px; height: 9px; border-radius: 3px; background: var(--accent); transform: rotate(45deg); }
+  li b { font-weight: 800; }
+  .note { color: var(--muted); font-size: 14.5px; }
+  .foot { margin-top: 34px; color: var(--muted); font-size: 13.5px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="brand">Dad, I'm Bored</span>
+  <div class="card">
+    <h1>Privacy Policy</h1>
+    <p class="dates">Effective July 8, 2026 · Last updated July 8, 2026</p>
+    <p class="lede">
+      <b>Dad, I'm Bored</b> <span class="op">("the app," "we," "us")</span> is operated by
+      XM&nbsp;Ai&nbsp;LLC. This policy explains what we collect, why, and your choices.
+      The app is designed to be set up and operated by a <b>parent or guardian</b>.
+    </p>
+    <h2>What we collect</h2>
+    <ul>
+      <li><b>Account info</b> — your email address, and your name if you sign in with Google or Apple. Used to create and secure your account so your library follows you across devices.</li>
+      <li><b>Your children's basic info</b> — the first name and birthdate you enter for each child. The birthdate is used only to calculate an age so activities are age-appropriate; we do not ask for or store any other information about children.</li>
+      <li><b>Your activity library ("Plays")</b> — the activities you add, edit, or select, and which ones were suggested, chosen, or completed. Used to run the app and suggest better activities.</li>
+      <li><b>Photos you choose to submit</b> — if you use the "add from photo" feature, the image is sent to our processing service and to our AI provider to suggest activities based on what's visible. Photos are processed transiently to generate suggestions and are <b>not stored</b> by the app.</li>
+    </ul>
+    <p class="note">We do not show ads, and we do not use third-party advertising or analytics / tracking tools.</p>
+    <h2>How we use it</h2>
+    <p>To provide and secure the app: authenticate you, store your family's activity library, tailor age-appropriate suggestions, and generate activity ideas from photos you submit.</p>
+    <h2>Service providers we share with</h2>
+    <ul>
+      <li><b>Supabase</b> — hosts our database and handles sign-in and accounts.</li>
+      <li><b>Anthropic</b> — processes photos you submit to generate activity suggestions.</li>
+      <li><b>Google / Apple</b> — only if you choose "Sign in with Google/Apple," to authenticate you.</li>
+    </ul>
+    <p>These providers process data on our behalf to deliver the features above. We do not sell personal information.</p>
+    <h2>Children's privacy</h2>
+    <p>The app is intended for use by a parent or guardian, who is the account holder. The only children's data in the app is the first name and birthdate a parent chooses to enter about their own child, used solely to tailor age-appropriate activities. We do not knowingly collect personal information directly from children, and we do not use children's data for advertising or profiling.</p>
+    <h2>Data retention &amp; deletion</h2>
+    <p>We keep your data while your account is active. To access or delete your account and associated data, contact us at <a href="mailto:alharris603@gmail.com">alharris603@gmail.com</a> and we will process the request. (In-app account deletion is planned.)</p>
+    <h2>Changes</h2>
+    <p>We'll update this policy as the app evolves and revise the "Last updated" date above.</p>
+    <h2>Contact</h2>
+    <p>Questions or requests: <a href="mailto:alharris603@gmail.com">alharris603@gmail.com</a>.</p>
+  </div>
+  <p class="foot">XM Ai LLC · Dad, I'm Bored</p>
+</div>
+</body>
+</html>
